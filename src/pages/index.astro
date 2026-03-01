@@ -1,0 +1,10 @@
+---
+import { MainVisual } from '@/components/MainVisual'
+import Layout from '@/layouts/Layout.astro'
+---
+
+<Layout title="Welcome to Astro.">
+  <main style="margin:0;padding:0;overflow:hidden;">
+    <MainVisual client:only="react" />
+  </main>
+</Layout>
